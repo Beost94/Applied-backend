@@ -1,0 +1,27 @@
+
+.env
+.env.*
+!.env.example
+
+
+target/
+out/
+build/
+
+
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+
+.DS_Store
+Thumbs.db
+
+
+*.log
+logs/
+
+docker-compose.override.yml
